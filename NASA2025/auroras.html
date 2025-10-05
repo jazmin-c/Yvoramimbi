@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>La visita de Lumi - Auroras y luces danzantes</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Orbitron:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --color-primary: #ce1eff;
+    --color-secondary: #ffffff;
+    --color-accent: #FF69B4;
+    --color-text-light: #6f8cb8;
+    --color-text-dark: #230438;
+  }
+  body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    color: var(--color-secondary);
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+    background-color: #210836 !important;
+  }
+  h2 {
+    margin-top: 2rem;
+    color: #c5f361 !important;
+    font-family: 'Orbitron', sans-serif;
+    text-shadow: 0 0 8px #b38cf1, 0 0 20px #b19cd9, 0 0 30px #b19cd9;
+    border-bottom: 2px solid #b19cd9 !important;
+    padding-bottom: 5px;
+  }
+  p {
+    line-height: 1.8;
+    font-size: 1.1em;
+  }
+  strong {
+    color: var(--color-primary);
+    font-weight: 700;
+  }
+  em {
+    color: var(--color-secondary);
+    font-style: normal;
+  }
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+  li {
+    background: rgba(246, 245, 245, 0.1);
+    margin-bottom: 8px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border-left: 4px solid var(--color-accent);
+  }
+  .illustration {
+    margin: 2em 0;
+    text-align: center;
+  }
+  img {
+    max-width: 100%;
+    width: 300px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(206, 113, 113, 0.7), 0 0 30px var(--color-secondary);
+    transition: transform 0.3s ease;
+  }
+  img:hover {
+    transform: scale(1.03);
+  }
+  .illustration p {
+    font-size: 0.9em;
+    color: var(--color-secondary);
+    margin-top: 10px;
+  }
+  button {
+    display: block;
+    margin: 40px auto 20px;
+    padding: 15px 30px;
+    border-radius: 999px;
+    background: var(--color-accent);
+    color: var(--color-text-dark);
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    font-weight: 700;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: background 0.3s ease, transform 0.3s ease;
+  }
+  button:hover {
+    background: var(--color-primary);
+    transform: translateY(-3px);
+  }
+  article {
+    background-image: url('ima1.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 30px;
+    border-radius: 12px;
+    color: white;
+  }
+  article h2,
+  article p,
+  article ul,
+  article li {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px 15px;
+    border-radius: 8px;
+  }
+</style>
+</head>
+<body>
+  <article>
+    <h2>Auroras y luces danzantes</h2>
+    <p>¡Y entonces, la magia sucede! Al llegar a la Tierra, me encuentro con su escudo invisible: el <em>campo magnético</em>. Cuando mi energía y partículas chocan con la atmósfera, pintan el cielo con luces de colores que bailan. ¡Es un espectáculo asombroso conocido como <strong>auroras</strong>, un gran show de luces en el Polo Norte y el Polo Sur!</p>
+    <div class="illustration">
+      <img src="ima2.png" alt="Auroras iluminando el cielo nocturno" />
+      <p>Hermosas auroras iluminando el cielo nocturno.</p>
+    </div>
+    <button onclick="window.location.href='viaje.html'">⬅ Anterior</button>
+    <button onclick="window.location.href='travesuras.html'">Siguiente ➡</button>
+  </article>
+</body>
+</html>

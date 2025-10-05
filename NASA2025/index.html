@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>La visita de Lumi - Inicio</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Orbitron:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --color-primary: #ce1eff; /* Brillante violeta */
+    --color-secondary: #ffffff; 
+    --color-accent: #FF69B4; /* Rosa vibrante */
+    --color-text-light: #6f8cb8;
+    --color-text-dark: #230438;
+    --color-bg: #210836;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-secondary);
+    text-align: center;
+    padding: 40px;
+  }
+
+  h1 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+    color: #c5f361;
+    font-family: 'Orbitron', sans-serif;
+    text-shadow:
+      0 0 8px #b38cf1,
+      0 0 20px #b19cd9,
+      0 0 30px #b19cd9;
+  }
+
+  p {
+    opacity: 0.9;
+    max-width: 650px;
+    margin: auto;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: var(--color-secondary);
+  }
+
+  button {
+    margin-top: 40px;
+    padding: 15px 30px;
+    border-radius: 999px;
+    background: var(--color-accent);
+    color: var(--color-text-dark);
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    font-weight: 700;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: background 0.3s ease, transform 0.3s ease;
+  }
+
+  button:hover {
+    background: var(--color-primary);
+    transform: translateY(-3px);
+  }
+</style>
+</head>
+<body>
+  <h1>La visita de Lumi, la Llama Solar</h1>
+  <p>¿Quieres saber quién es Lumi y cómo afecta a distintas personas en la Tierra?</p>
+  <button onclick="window.location.href='cuento.html'">Leer cuento</button>
+</body>
+</html>

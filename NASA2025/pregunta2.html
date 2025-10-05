@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Pregunta 2</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Orbitron:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --color-primary: #ce1eff; /* Violeta brillante */
+    --color-secondary: #ffffff;
+    --color-accent: #FF69B4; /* Rosa vibrante */
+    --color-text-dark: #230438;
+    --color-bg: #210836;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-secondary);
+    max-width: 700px;
+    margin: auto;
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  h3 {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    font-family: 'Orbitron', sans-serif;
+    color: #c5f361;
+    text-shadow:
+      0 0 8px #b38cf1,
+      0 0 20px #b19cd9,
+      0 0 30px #b19cd9;
+  }
+
+  button {
+    display: block;
+    margin: 15px auto;
+    padding: 15px 30px;
+    border-radius: 999px;
+    background: var(--color-accent);
+    color: var(--color-text-dark);
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: 700;
+    min-width: 250px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: background 0.3s ease, transform 0.3s ease;
+  }
+
+  button:hover {
+    background: var(--color-primary);
+    transform: translateY(-3px);
+  }
+</style>
+</head>
+<body>
+  <h3>2. ¿Qué luces aparecen en el cielo cuando las partículas chocan con la atmósfera?</h3>
+  <button onclick="answer(true)">✨ Auroras</button>
+  <button onclick="answer(false)">⚡ Relámpagos</button>
+
+  <script>
+    function answer(correct) {
+      if(correct) {
+        alert('¡Correcto! 🎉');
+        localStorage.setItem('score', (parseInt(localStorage.getItem('score')) || 0) + 1);
+      } else {
+        alert('Ups, intenta de nuevo.');
+      }
+      window.location.href = 'pregunta3.html';
+    }
+  </script>
+</body>
+</html>
